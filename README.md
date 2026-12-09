@@ -1,5 +1,5 @@
 EXPERIMENT 7: IMPLEMENT ALPHA-BETA PRUNING OF MINIMAX SEARCH ALGORITHM FOR A SIMPLE TIC-TAC-TOE GAME
-Name: K RAGAPRIYAN Register Number: 212225040323
+Name: Bandi Poorvika Register Number: 212225040044
 
 AIM
 To implement Alpha-Beta Pruning of the Minimax Search Algorithm for a simple Tic-Tac-Toe game using Python 3.
